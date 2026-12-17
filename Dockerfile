@@ -13,6 +13,7 @@ RUN mkdir -p /usr/local/tomcat/webapps/ROOT/WEB-INF/classes \
        @sources.txt \
     && rm -rf /build
 
+WORKDIR /usr/local/tomcat
 EXPOSE 8080
 
 CMD ["sh", "-c", "sed -i \"s/port=\\\"8080\\\"/port=\\\"${PORT:-8080}\\\"/\" /usr/local/tomcat/conf/server.xml && exec catalina.sh run"]
