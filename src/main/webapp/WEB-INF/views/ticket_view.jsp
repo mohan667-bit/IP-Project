@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>E-Ticket #<c:out value="${ticket.id}"/> - Bus Ticket Booking</title>
+    <title>E-Ticket #<c:out value="${ticket.id}"/> - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
@@ -14,10 +14,10 @@
     <div class="ticket-box">
         <div class="ticket-pass-head">
             <div>
-                <h2>Bus E-Ticket</h2>
+                <h2>RideX E-Ticket</h2>
                 <div style="font-size:13px;opacity:0.9;">Ticket #<c:out value="${ticket.id}"/></div>
             </div>
-            <span class="badge" style="background:#fff;color:var(--rb-red);">
+            <span class="badge" style="background:#fff;color:var(--rx-primary);">
                 <c:out value="${ticket.status}"/>
             </span>
         </div>
@@ -54,7 +54,7 @@
             </div>
             <div class="ticket-row">
                 <strong>Total Fare Paid</strong>
-                <span style="font-size:18px;font-weight:800;color:var(--rb-red);">&#8377;<c:out value="${ticket.totalFare}"/></span>
+                <span style="font-size:18px;font-weight:800;color:var(--rx-primary);">&#8377;<c:out value="${ticket.totalFare}"/></span>
             </div>
             <div class="ticket-row" style="border-bottom: none;">
                 <strong>Booked On</strong>

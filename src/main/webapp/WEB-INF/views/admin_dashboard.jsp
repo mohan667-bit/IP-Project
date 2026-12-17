@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Admin Dashboard - Bus Ticket Booking</title>
+    <title>Admin Dashboard - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
@@ -100,7 +100,7 @@
                     datasets: [{
                         label: "Confirmed Bookings",
                         data: counts,
-                        backgroundColor: "#d84e55",
+                        backgroundColor: "#4f46e5",
                         borderRadius: 6
                     }]
                 },

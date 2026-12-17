@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Register - Bus Ticket Booking</title>
+    <title>Register - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
     <div class="auth-wrapper">
         <div class="auth-banner">
             <div>
-                <h2>Join &amp; Travel Smarter</h2>
+                <h2>Travel Smarter with RideX</h2>
                 <p>Create your free passenger account in seconds and manage all your bus journeys from one place.</p>
                 <ul class="auth-perks">
                     <li>&#10003; View seat maps before booking</li>
@@ -51,7 +51,7 @@
             </form>
 
             <p class="text-muted">
-                Already registered? <a href="${pageContext.request.contextPath}/login" style="color:var(--rb-red);font-weight:700;">Sign in here</a>
+                Already registered? <a href="${pageContext.request.contextPath}/login" style="color:var(--rx-primary);font-weight:700;">Sign in here</a>
             </p>
         </div>
     </div>

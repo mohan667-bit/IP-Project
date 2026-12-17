@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Login - Bus Ticket Booking</title>
+    <title>Login - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
@@ -14,8 +14,8 @@
     <div class="auth-wrapper">
         <div class="auth-banner">
             <div>
-                <h2>India's Smart Bus Ticket Portal</h2>
-                <p>Search routes across cities, pick your exact window seat, and download instant e-tickets.</p>
+                <h2>RideX Smart Intercity Travel</h2>
+                <p>Search verified bus routes, pick your exact seat on the cabin map, and get instant e-tickets.</p>
                 <ul class="auth-perks">
                     <li>&#10003; Live 2 + Aisle + 2 Seat Selection</li>
                     <li>&#10003; Zero Double-Booking (Atomic JDBC TX)</li>
@@ -61,7 +61,7 @@
             </div>
 
             <p class="text-muted">
-                New passenger? <a href="${pageContext.request.contextPath}/register" style="color:var(--rb-red);font-weight:700;">Create an account</a>
+                New passenger? <a href="${pageContext.request.contextPath}/register" style="color:var(--rx-primary);font-weight:700;">Create an account</a>
             </p>
         </div>
     </div>

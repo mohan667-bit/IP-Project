@@ -4,19 +4,19 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Search Buses - Bus Ticket Booking</title>
+    <title>Search Buses - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
 <jsp:include page="/WEB-INF/views/header.jsp"/>
 
-<section class="rb-hero">
-    <h1>Book Bus Tickets Online</h1>
-    <p>Compare buses, check live seat availability, and book your journey in seconds.</p>
+<section class="rx-hero">
+    <h1>Book Your Bus Ride with RideX</h1>
+    <p>Compare routes, check live seat availability, and book your journey in seconds.</p>
 </section>
 
-<div class="rb-search-shell">
-    <form action="${pageContext.request.contextPath}/user/search" method="get" class="rb-search-bar">
+<div class="rx-search-shell">
+    <form action="${pageContext.request.contextPath}/user/search" method="get" class="rx-search-bar">
         <div class="form-group">
             <label for="source">From</label>
             <input type="text" id="source" name="source" list="sourceList"

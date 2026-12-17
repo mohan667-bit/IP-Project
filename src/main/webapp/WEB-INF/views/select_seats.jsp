@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Select Seats - Bus Ticket Booking</title>
+    <title>Select Seats - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
@@ -98,7 +98,7 @@
                     </div>
                     <div class="summary-line summary-total">
                         <span>Total Amount</span>
-                        <span style="color:var(--rb-red);">&#8377;<span id="totalFare">0.00</span></span>
+                        <span style="color:var(--rx-primary);">&#8377;<span id="totalFare">0.00</span></span>
                     </div>
                 </div>
 

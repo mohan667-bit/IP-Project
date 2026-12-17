@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Bookings - Bus Ticket Booking</title>
+    <title>My Bookings - RideX</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
@@ -38,7 +38,7 @@
             <div class="card">
                 <p class="text-muted" style="margin:0;">
                     You have no bookings yet.
-                    <a href="${pageContext.request.contextPath}/user/search" style="color:var(--rb-red);font-weight:700;">Search buses</a> to book your first trip.
+                    <a href="${pageContext.request.contextPath}/user/search" style="color:var(--rx-primary);font-weight:700;">Search buses</a> to book your first trip.
                 </p>
             </div>
         </c:when>

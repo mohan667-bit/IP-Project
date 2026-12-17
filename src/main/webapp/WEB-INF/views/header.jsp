@@ -9,7 +9,7 @@
                 <circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/>
             </svg>
         </span>
-        <span>redBus<span style="color:#1e2330;font-weight:600;font-size:13px;margin-left:6px;">College Clone</span></span>
+        <span>Ride<span class="brand-accent">X</span></span>
     </a>
 
     <div class="nav-links">
