@@ -100,8 +100,8 @@
                     datasets: [{
                         label: "Confirmed Bookings",
                         data: counts,
-                        backgroundColor: "#2563eb",
-                        borderRadius: 5
+                        backgroundColor: "#d84e55",
+                        borderRadius: 6
                     }]
                 },
                 options: {
