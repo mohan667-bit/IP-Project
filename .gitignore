@@ -1,0 +1,8 @@
+build/
+*.class
+*.log
+*.tmp
+*.docx
+*.pptx
+.DS_Store
+Thumbs.db
